@@ -1,0 +1,51 @@
+{
+  "run_id": 70,
+  "http_status": 200,
+  "total_latency_ms": 1693.64,
+  "steps": 6,
+  "injected_fault": "retry_storm",
+  "tool_calls": [
+    {
+      "tool_name": "get_order",
+      "latency_ms": 244.14,
+      "valid_schema": true,
+      "status": "error",
+      "error_type": "timeout_retry"
+    },
+    {
+      "tool_name": "get_order",
+      "latency_ms": 257.41,
+      "valid_schema": true,
+      "status": "error",
+      "error_type": "timeout_retry"
+    },
+    {
+      "tool_name": "get_order",
+      "latency_ms": 339.42,
+      "valid_schema": true,
+      "status": "error",
+      "error_type": "timeout_retry"
+    },
+    {
+      "tool_name": "get_order",
+      "latency_ms": 297.99,
+      "valid_schema": true,
+      "status": "error",
+      "error_type": "timeout_retry"
+    },
+    {
+      "tool_name": "get_order",
+      "latency_ms": 272.57,
+      "valid_schema": true,
+      "status": "error",
+      "error_type": "timeout_retry"
+    },
+    {
+      "tool_name": "get_order",
+      "latency_ms": 282.11,
+      "valid_schema": true,
+      "status": "ok",
+      "error_type": null
+    }
+  ]
+}
